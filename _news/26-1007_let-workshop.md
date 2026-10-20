@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-We successfully co-organized the [LeT workshop](https://let-workshop.github.io/2026/) @ POSTECH! This workshop brought together learning theory researchers from across Korea for networking and discussion. 
+We successfully co-organized the [LeT workshop](https://let-workshop.github.io/2026/) @ POSTECH! This workshop brought together learning theory researchers from across Korea for networking and discussion.
