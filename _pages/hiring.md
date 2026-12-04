@@ -18,7 +18,7 @@ Besides what we listed in [research]({{ '/research/' | relative_url }}), we are 
 We are currently a theory-focused lab, but we are expanding to empirical research, so you do not have to be a theorist to join us.
 We value exploring how theoretically-derived algorithms work out in real-world problems, so even theory students will be working from modern ML setups to evaluate their algorithms.
 
-Examples from our recent work: [Colt'25](https://arxiv.org/abs/2502.10826) and [Beyond RLHF](https://arxiv.org/abs/2506.01523).
+Examples from our recent work: [COLT'25](https://arxiv.org/abs/2502.10826) and [Beyond RLHF](https://arxiv.org/abs/2506.01523).
 
 ### Equipments
 
